@@ -1,6 +1,6 @@
 This page outlines the state&quality of the C++ emulator BadBoy.
 
-* Instruction emulation passes cpu_instr test from: https://gbdev.gg8.se/files/roms/blargg-gb-tests/ indicating high level of instruction accuracy.
+* Instruction emulation passes cpu_instr test from: https://gbdev.gg8.se/files/roms/blargg-gb-tests/ indicating high level of instruction accuracy. Timing test has not been run yet.
 * Video processor has decent compatibility on both DMG and CGB levels, but a few details are missing:
   * not all STAT interrupts implemented
   * video clock keeps running even if video is disabled
