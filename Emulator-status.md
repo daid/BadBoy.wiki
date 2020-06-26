@@ -10,3 +10,5 @@ This page outlines the state&quality of the C++ emulator BadBoy.
 * many "bugs" are not emulated, like skipping an instruction after halt, and the oam corruption bug. As well as vram access while the video is accessing it. None of these really impact the goal of BadBoy
 * battery backed sram is not saved
 * mbc5 is assumed. Which is usually backwards compattible with older mbc, except for "buggy" details.
+* no link cable emulation
+* interrupt timing most certainly incorrect.
