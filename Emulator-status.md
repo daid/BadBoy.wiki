@@ -1,0 +1,10 @@
+This page outlines the state&quality of the C++ emulator BadBoy.
+
+* Instruction emulation passes cpu_instr test from: https://gbdev.gg8.se/files/roms/blargg-gb-tests/ indicating high level of instruction accuracy.
+* Video processor has decent compatibility on both DMG and CGB levels, but a few details are missing:
+  * not all STAT interrupts implemented
+  * video clock keeps running even if video is disabled
+  * priority overrides in CGB ignored
+* timer implementation not very accurate, timer speed is correct, but details on cycle accuracy are wrong https://gbdev.io/pandocs/Timer_Obscure_Behaviour.html
+* sound implementation is a stub with just enough workaround to get certain roms to run.
+* many "bugs" are not emulated, like skipping an instruction after halt, and the oam corruption bug. As well as vram access while the video is accessing it. None of these really impact the goal of BadBoy
