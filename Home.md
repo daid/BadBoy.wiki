@@ -12,9 +12,11 @@ custom_mark10
     Disassembly [shape=folder];
     Assembler;
     NewROM [shape=folder];
+    SymbolFile [shape=folder];
 
     ROM -> Emulator -> InstrumentationData -> Disassembler -> Disassembly -> Assembler -> NewROM;
     ROM -> Disassembler;
+    Assembler -> SymbolFile -> Disassembler;
   }
 custom_mark10
 </details>
