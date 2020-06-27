@@ -5,18 +5,21 @@ Welcome to the BadBoy wiki!
 <summary></summary>
 custom_mark10
   digraph G {
-    rankdir="LR";
     ROM [shape=folder];
     Emulator;
-    InstrumentationData [shape=folder];
+    Instrumentation Data [shape=folder];
     Disassembler;
     Disassembly [shape=folder];
+    Assembler;
+    New ROM;
 
     ROM -> Emulator;
-    Emulator -> InstrumentationData;
-    InstrumentationData -> Disassembler;
+    Emulator -> Instrumentation Data;
+    Instrumentation Data -> Disassembler;
     ROM -> Disassembler;
     Disassembler -> Disassembly;
+    Disassembly -> Assembler;
+    Assembler -> New ROM;
   }
 custom_mark10
 </details>
