@@ -5,7 +5,7 @@ Welcome to the BadBoy wiki!
 <summary></summary>
 custom_mark10
   digraph G {
-    size ="4,4";
+    rankdir="LR";
     ROM [shape=folder];
     Emulator;
     InstrumentationData [shape=folder];
