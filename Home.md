@@ -11,7 +11,7 @@ custom_mark10
     Disassembler;
     Disassembly [shape=folder];
     Assembler;
-    NewROM;
+    NewROM [shape=folder];
 
     ROM -> Emulator -> InstrumentationData -> Disassembler -> Disassembly -> Assembler -> NewROM;
     ROM -> Disassembler;
