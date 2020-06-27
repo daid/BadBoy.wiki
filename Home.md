@@ -7,19 +7,14 @@ custom_mark10
   digraph G {
     ROM [shape=folder];
     Emulator;
-    Instrumentation Data [shape=folder];
+    InstrumentationData [shape=folder];
     Disassembler;
     Disassembly [shape=folder];
     Assembler;
-    New ROM;
+    NewROM;
 
-    ROM -> Emulator;
-    Emulator -> Instrumentation Data;
-    Instrumentation Data -> Disassembler;
+    ROM -> Emulator -> InstrumentationData -> Disassembler -> Disassembly -> Assembler -> NewROM;
     ROM -> Disassembler;
-    Disassembler -> Disassembly;
-    Disassembly -> Assembler;
-    Assembler -> New ROM;
   }
 custom_mark10
 </details>
