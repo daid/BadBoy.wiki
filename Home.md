@@ -17,6 +17,7 @@ custom_mark10
     ROM -> Emulator -> InstrumentationData -> Disassembler -> Disassembly -> Assembler -> NewROM;
     ROM -> Disassembler;
     Assembler -> SymbolFile -> Disassembler;
+    Disassembly -> Disassembler [label="Annotations"];
   }
 custom_mark10
 </details>
