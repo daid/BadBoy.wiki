@@ -6,9 +6,9 @@ Welcome to the BadBoy wiki!
 custom_mark10
   digraph G {
     size ="4,4";
-    main [shape=box];
-    main -> parse [weight=8];
-    parse -> execute;
+    ROM [shape=box];
+    ROM -> Emulator [weight=8];
+    Emulator -> execute;
     main -> init [style=dotted];
     main -> cleanup;
     execute -> { make_string; printf};
