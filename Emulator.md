@@ -38,7 +38,8 @@ But other data could look differently. For example, graphics. If graphics are in
 
 Other common things, `MARK_INSTR|MARK_DATA`, indicating that this was part of an instruction, but not the first instruction byte, but data after it.
 
-Bigger example: ```
+Bigger example:
+```
 ld a, $10       ; MARK_INSTR
                 ; MARK_INSTR|MARK_DATA ID_ROM[0x2100]
 ld hl, $2100    ; MARK_INSTR
@@ -46,6 +47,7 @@ ld hl, $2100    ; MARK_INSTR
                 ; MARK_INSTR|MARK_DATA|MARK_PTR_HIGH
 ld [hl], a      ; MARK_INSTR
 ```
+
 The first `ld` byte is marked as `MARK_INSTR`, but the 2nd byte will be `MARK_INSTR|MARK_DATA`, with `ID_ROM` and address `0x2100` as `used_as`, indicating that the byte after the `ld` is used as a bank switch.
 
 The data loaded to `hl` is marked as pointer as that is deferenced as a pointer on the 3rd instruction.
