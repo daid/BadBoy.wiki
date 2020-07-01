@@ -17,3 +17,14 @@ This is how byte data is exported, byte data is the most common on a new disasse
 * **S**: Used as value for a sound register ($FF10 to $FF30)
 * **W**: Used as value the wave table ($FF30 to $FF40)
 * **R**: Used as value for a register ($FF00 to $FF80 or $FFFF, if not a sound register)
+
+# Other data
+Generally exported as:
+`ld a, $10      ;; 00:24a2 $3e $10 Bank`
+Where `Bank` can be various different keywords for different data, including all the register names and various other things:
+* **GFX**: Graphics data
+* **BackgroundTile**: Background tile data in VRAM
+* **Sprite X** **Sprite Y**: Sprite X or Y positions
+* **Sprite Tile**: Tile number of a sprite
+* **Sprite Attribute**: Attribute data of a sprite
+* **Bank**: Indicating a bank number
