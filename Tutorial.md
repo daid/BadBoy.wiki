@@ -3,7 +3,7 @@
 ### WARNING Unfinished content ahead WARNING
 
 # Required tools
-* [bgb emulator](https://bgb.bircd.org/)
+* [BGB emulator](https://bgb.bircd.org/)
 * [Python](https://www.python.org/) version 3.6 or higher
 * BadBoy Emulator
 * BadBoy Disassembler
@@ -37,3 +37,4 @@ Init:
 6. We will re-run the disassembler with the symbol file: `python3 tools/main.py game.gbc --instrumentation game.output.1 --sym game/game.sym --source game --output game`.
    This will re-make the disassembly but now with the added knowledge from the `Init:` label we added.
 7. If we re-open `game/src/bank00.asm` and goto the `jp` instruction at $0100 you will notice that the label there has been updated to be `Init` instead of `code_000_2161`. And while this label had only a single reference, sometimes there are hundreds of references to a label, so updating them all like this is safe and quick.
+8. Another reason for having the `game.sym` file is in the BGB emulator. While the BadBoy emulator is good for getting an instrumentation file, BGB is perfect for debugging the ROM. You can inspect memory, the video memory, modify code on the fly, place breakpoints, etc... it is a really powerful tool. And, it reads the `.sym` file generated from re-building the ROM. Allowing you to better see what is going on.
