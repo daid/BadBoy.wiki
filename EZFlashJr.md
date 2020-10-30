@@ -4,7 +4,7 @@ To use this you need an SD cart image. You could create one by dumping an existi
 ``` bash
 dd if=/dev/zero of=sd.image bs=1M count=128
 echo ',,c;' | sfdisk sd.image
-mformat -i sd.image@@1M # (If this gives an error, your mtools is too old)
+mformat -i sd.image@@1M # (If this gives an error, your mtools package is too old)
 
 git clone https://github.com/daid/ezflashjr.git
 mcopy -o -i sd.image@@1M ezflashjr/official/FW5_K1.05RC/ezgb.dat ::/
